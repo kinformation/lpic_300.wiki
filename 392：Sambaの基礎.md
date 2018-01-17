@@ -1,0 +1,3 @@
+* [392.1 Sambaの概念とアーキテクチャ](https://github.com/kinformation/lpic_300/wiki/392.1-Samba%E3%81%AE%E6%A6%82%E5%BF%B5%E3%81%A8%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3)
+* [392.2 Sambaを設定する](https://github.com/kinformation/lpic_300/wiki/392.2-Samba%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)
+* [392.3 Sambaの保守](https://github.com/kinformation/lpic_300/wiki/392.3-Samba%E3%81%AE%E4%BF%9D%E5%AE%88)
